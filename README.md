@@ -13,4 +13,4 @@ that for this one cask.
 
 | Cask | |
 |---|---|
-| [`vmat-vna`](Casks/vmat-vna.rb) | [VMAT VNA](https://github.com/matsvandamme/vmat-vna): run a SYSJOINT NanoVNA-F V2 vector network analyser from a Mac, with its command-line tool as `vna` |
+| [`vmat-vna`](Casks/vmat-vna.rb) | [VMAT VNA](https://github.com/matsvandamme/vmat-vna): run a SYSJOINT NanoVNA-F V2 or a NanoVNA-H vector network analyser from a Mac, with its command-line tool as `vna` |

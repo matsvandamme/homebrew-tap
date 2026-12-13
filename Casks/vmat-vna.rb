@@ -1,10 +1,10 @@
 cask "vmat-vna" do
-  version "0.2.0"
-  sha256 "8fe2c8ff6d0761f217bd5cc6ea664161ec842eda3a9f842092ba3b136a6d55f2"
+  version "0.3.0"
+  sha256 "ccbde35a3985dc18fd74227e86aa0f87ba6b822cf84a71f9d30ceed9e5025c95"
 
   url "https://github.com/matsvandamme/vmat-vna/releases/download/v#{version}/VMAT-VNA-#{version}.zip"
   name "VMAT VNA"
-  desc "Control a SYSJOINT NanoVNA-F V2 vector network analyser"
+  desc "Control a SYSJOINT NanoVNA-F V2 or NanoVNA-H vector network analyser"
   homepage "https://github.com/matsvandamme/vmat-vna"
 
   livecheck do
