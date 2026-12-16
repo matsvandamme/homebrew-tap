@@ -1,6 +1,6 @@
 cask "vmat-vna" do
-  version "0.4.1"
-  sha256 "41b626d95ce39a1759f48e223928c3c83a9008c388bc62ea1442e02c9aa3ef25"
+  version "0.4.2"
+  sha256 "215e61fae8f5972d27a57f1e22397018af28ce5313aea739a7bf6834d199a49b"
 
   url "https://github.com/matsvandamme/vmat-vna/releases/download/v#{version}/VMAT-VNA-#{version}.zip"
   name "VMAT VNA"
